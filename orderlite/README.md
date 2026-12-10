@@ -8,7 +8,7 @@ Individual project Cloud Computing (Week 12 + Final Project) — **Track A: Clou
 
 REST API pesanan sederhana yang berjalan di Amazon EC2 dan menyimpan data di Amazon RDS for MySQL di private subnet.
 
-![Arsitektur](orderlite/docs/architecture.png)
+![Arsitektur](docs/architecture.png)
 
 ## Arsitektur singkat
 
