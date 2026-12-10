@@ -6,7 +6,7 @@ Individual project Cloud Computing (Week 12 + Final Project) — **Track A: Clou
 🎥 **Video demo:** https://drive.google.com/file/d/16bFExY1iC8dlIZTk2RC4fgEXXFbVoDM0/view?usp=sharing
 REST API pesanan sederhana yang berjalan di Amazon EC2 dan menyimpan data di Amazon RDS for MySQL di private subnet.
 
-![Arsitektur](docs/architecture.png)
+![Arsitektur](orderlite/docs/architecture.png)
 
 ## Arsitektur singkat
 
